@@ -14,7 +14,7 @@ import vdf
 
 
 REPO_ROOT = op.abspath(op.join(op.dirname(__file__), ".."))
-APP_PATH = op.join(REPO_ROOT, "steam_mass_launch_ops_setter.pyw")
+APP_PATH = op.join(REPO_ROOT, "steam_mass_launch_ops_setter.py")
 DARWIN_STEAM_DIR = "~/Library/Application Support/Steam"
 LINUX_STEAM_DIR = "~/.steam/steam"
 WINDOWS_STEAM_DIR = r"C:\Program Files (x86)\Steam"
@@ -66,7 +66,7 @@ class DummyWindow:
 
 
 def load_app_module(module_name):
-    """Load the .pyw application as an importable module."""
+    """Load the application module from the repository source file."""
 
     loader = SourceFileLoader(module_name, APP_PATH)
     spec = importlib.util.spec_from_loader(module_name, loader)
