@@ -119,6 +119,7 @@ class MainWindow(tk.Tk):
             if process.name().lower() in (
                 "steam",  # Linux
                 "steam.exe",  # Windows
+                "steam_osx",  # macOS
                 ):
                 # We found Steam running, stop searching
                 self.found_steam = True
@@ -355,5 +356,6 @@ class MainWindow(tk.Tk):
         self.refresh_statistics()
 
 
-MainWindow()
-sys.exit(0)
+if __name__ == "__main__":
+    MainWindow()
+    sys.exit(0)
