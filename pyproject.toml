@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "steam-mass-launch-ops-setter"
+version = "1.2.0"
+description = "Set the launch options for all your Steam apps to the same thing."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+dependencies = [
+    "psutil",
+    "vdf",
+]
+
+[project.scripts]
+steam-mass-launch-ops-setter = "steam_mass_launch_ops_setter:main"
+
+[tool.setuptools]
+py-modules = ["steam_mass_launch_ops_setter"]
